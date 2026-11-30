@@ -40,7 +40,7 @@ function getAllItems() {
     };
 }
 
-// this function is needed instead of just checking for !paramter
+// this function is needed instead of just checking for !parameter
 // in the functions above.  because the keys of 'false' and '0'
 // would evaluate to false
 const isBadParameter = (p) => p == undefined || p == null;
