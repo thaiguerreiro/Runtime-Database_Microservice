@@ -29,7 +29,7 @@ response = requests.delete(f"http://localhost:5001/items/{key}")
 
 ### How to RECEIVE data
 store request's response into a variable as shown above. Http handles request/receive. 
-###### (e.i., there is no special extra step you need to do to recieve the data, the program shown above handles it)
+###### (e.i., there is no special extra step you need to do to receive the data, the program shown above handles it)
 
 
 ## UML sequence diagram
