@@ -11,13 +11,13 @@ function setItem(key, value) {
   return { success: true };
 }
 
-// Removes the key and value of an item from the databse
+// Removes the key and value of an item from the database
 function deleteItem(key) {
 
   if (!Object.hasOwn(database, key))
     return { success: false, error: "key does not exist" };
 
-  // set item key in database to value
+  // remove item key from database
   delete database[key];
   return { success: true };
 }
@@ -40,7 +40,7 @@ function getAllItems() {
     };
 }
 
-// this function is needed instead of just checking for !paramter
+// this function is needed instead of just checking for !parameter
 // in the functions above.  because the keys of 'false' and '0'
 // would evaluate to false
 const isBadParameter = (p) => p == undefined || p == null;
@@ -103,7 +103,7 @@ app.get("/items", (req, res) => {
 });
 
 
-// Dekete an item
+// Delete an item
 app.delete("/items/:key", (req, res) => {
     const key = req.params.key;
 
